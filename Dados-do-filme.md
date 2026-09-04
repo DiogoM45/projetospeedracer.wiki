@@ -20,4 +20,7 @@ O filme combina corridas futuristas, ação e aventura, apresentando um universo
 
 ## Relação com o Projeto
 
-O projeto utiliza elementos inspirados no universo do filme, como personagens, veículos e corridas. Além de mais de um cenário, já que no filme diversas corridas acontecem em lugares diferenntes.
+Projeto foi desenvolvido com base no filme Speed Racer (2008), utilizando seu universo, personagens e elementos relacionados ao automobilismo como principal inspiração para a criação da aplicação. O objetivo é apresentar informações sobre o filme de maneira organizada e interativa, permitindo que o usuário conheça melhor aspectos importantes da obra.
+A aplicação possui diferentes telas destinadas à apresentação de conteúdos como o título do filme, informações sobre os atores, data de lançamento e direção. Esses conteúdos são organizados visualmente para facilitar a navegação e tornar a experiência do usuário mais dinâmica.
+Além disso, o projeto busca aplicar conhecimentos de desenvolvimento em Flutter, utilizando diferentes widgets para a construção da interface. Os dados apresentados não ficam definidos diretamente nas telas, sendo carregados a partir de arquivos JSON e transformados em objetos utilizados pela aplicação.
+Dessa forma, o projeto une o tema cinematográfico de Speed Racer com conceitos de programação, organização de dados e desenvolvimento de interfaces, criando uma aplicação inspirada no filme e estruturada de acordo com os requisitos técnicos propostos.
