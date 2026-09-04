@@ -15,11 +15,13 @@ Apresentar a aplicação e permitir a navegação para as demais telas.
 
 ---
 
-## Tela de Personagens
+## Tela 
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb859aeb-cb7d-41ea-ab88-e05fe9f221cb" />
+
 
 ### Finalidade
 
-Exibir os personagens disponíveis na aplicação.
+Exibir o desenvolvimento do projeto
 
 | Elemento | Widget | Classe/Atributo/Método |
 |---|---|---|
