@@ -6,39 +6,22 @@
 
 ### Finalidade
 
-Apresentar a aplicação e permitir a navegação para as demais telas.
+Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestora do projeto e a disciplina. Além de servir como ponto inicial para as outras páginas da aplicação.
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Atributo/Método | Fonte de Dados
 |---|---|---|
-| Título | Text |<img width="367" height="126" alt="image" src="https://github.com/user-attachments/assets/5745df5d-c18a-4b54-abb2-bc3c64f684f4" /> |
-| Imagem | Image | filme.imagem |
-| Botão Personagens | ElevatedButton | navegarPersonagens() |
-| Botão Carros | ElevatedButton | navegarCarros() |
+| Título | Text | style, textAlign, color | titulos.json | id, texto
+| NomeMúsica| Marquee(importado) | text, style, velocity, scrollAxis, pauseAfterRound | musicas.json | id, nome, link
+| Botão  Speed Racer| ElevatedButton | OnPressed, child | botoes.json | id, texto
+| Botão  ProximaPagina| ElevatedButton | OnPressed, child | botoes.json | id, texto
 
 ---
 
-## Tela 
-<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb859aeb-cb7d-41ea-ab88-e05fe9f221cb" />
-
-
-### Finalidade
-
-Exibir o desenvolvimento do projeto
-
-| Elemento | Widget | Classe/Atributo/Método |
-|---|---|---|
-| Lista | ListView.builder | personagens |
-| Nome | Text | personagem.nome |
-| Imagem | Image | personagem.imagem |
-| Descrição | Text | personagem.descricao |
-
----
-
-## Tela
+## Tela sobre Speed Racer (Filme)
 <img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/ed58a359-7b91-4575-96c5-ce0bb1e1d3c0" />
 
 
-### Finalidade
+### Finalidade:
 
 Esta tela tem como finalidade apresentar informações gerais sobre o filme Speed Racer ao usuário. Por meio dela, o usuário pode acessar conteúdos relacionados ao filme, como atores, data de lançamento e direção.
 
@@ -55,6 +38,23 @@ Informações | Text | filme.atores, filme.dataLancamento, filme.diretor
 Botão Site Oficial | ElevatedButton | abrirSiteOficial()
 Botões de navegação | IconButton | proximaPagina() e paginaAnterior()
 Voltar à página inicial | ElevatedButton | Navigator.push()
+
+---
+
+## Tela Desenvolvimento
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/bb859aeb-cb7d-41ea-ab88-e05fe9f221cb" />
+
+### Finalidade:
+
+Uma tela que há de apresentar o processo de desenvolvimento do jogo do Speed Racer, desde a fase conceitual com concepts arts e turn arounds, até a parte prática como relatos da programação e dificuldades encaradas na confecção do projeto.
+
+| Elemento | Widget | Classe/Atributo/Método |
+|---|---|---|
+| Lista | ListView.builder | personagens |
+| Nome | Text | personagem.nome |
+| Imagem | Image | personagem.imagem |
+| Descrição | Text | personagem.descricao |
+
 
 </body></html><!--EndFragment-->
 </body>
