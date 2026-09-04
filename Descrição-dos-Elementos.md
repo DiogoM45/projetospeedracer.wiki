@@ -8,8 +8,9 @@
 
 Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestora do projeto e a disciplina. Além de servir como ponto inicial para as outras páginas da aplicação.
 
-| Elemento | Widget | Atributo/Método | Fonte de Dados
+
 |---|---|---|
+| Elemento | Widget | Atributo/Método | Fonte de Dados
 | Título | Text | style, textAlign, color | titulos.json | id, texto
 | NomeMúsica| Marquee(importado) | text, style, velocity, scrollAxis, pauseAfterRound | musicas.json | id, nome, link
 | Botão  Speed Racer| ElevatedButton | OnPressed, child | botoes.json | id, texto
