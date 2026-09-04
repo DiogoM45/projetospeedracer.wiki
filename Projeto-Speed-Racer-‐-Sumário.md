@@ -10,5 +10,3 @@ A aplicação apresenta informações sobre personagens, veículos e corridas do
 
 - [Dados do Filme](Dados-do-Filme)
 - [Descrição dos Elementos](Descrição-dos-Elementos)
-- [Estrutura dos Arquivos](Estrutura-dos-Arquivos)
-- [Dados em JSON](Dados-em-JSON)
