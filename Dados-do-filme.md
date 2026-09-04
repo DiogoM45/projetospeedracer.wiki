@@ -9,8 +9,6 @@
 
 ## Sinopse
 
-## Sinopse
-
 *Speed Racer* (2008) acompanha Speed Racer, um jovem piloto extremamente talentoso que cresceu em uma família apaixonada por automobilismo. Desde criança, Speed sonha em seguir os passos de seu irmão mais velho, Rex Racer, e se tornar um dos maiores corredores do mundo.
 
 Ao lado de sua família, de sua namorada Trixie e de seus amigos, Speed participa de diversas competições utilizando o famoso Mach 5, um carro desenvolvido especialmente para enfrentar pistas perigosas e adversários cada vez mais habilidosos.
@@ -22,4 +20,4 @@ O filme combina corridas futuristas, ação e aventura, apresentando um universo
 
 ## Relação com o Projeto
 
-O projeto utiliza elementos inspirados no universo do filme, como personagens, veículos e corridas.
+O projeto utiliza elementos inspirados no universo do filme, como personagens, veículos e corridas. Além de mais de um cenário, já que no filme diversas corridas acontecem em lugares diferenntes.
