@@ -2,7 +2,8 @@
 
 ## Tela Inicial
 <img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/8818a3df-fb60-477a-8090-382803c459d8" />
-### Finalidade:
+
+## Finalidade:
 Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestora do projeto e a disciplina. Além de servir como ponto inicial para as outras páginas da aplicação.
 
 | Elemento | Widget | Atributo/Método | Fonte de Dados | Estrutura |
@@ -16,7 +17,9 @@ Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestor
 ## Tela sobre Speed Racer (Filme)
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/ed58a359-7b91-4575-96c5-ce0bb1e1d3c0" />
 
-### Finalidade:
+
+## Finalidade:
+
 Esta tela tem como finalidade apresentar informações gerais sobre o filme Speed Racer ao usuário. Por meio dela, o usuário pode acessar conteúdos relacionados ao filme, como atores, data de lançamento e direção.
 Além das informações exibidas na própria aplicação, a tela disponibiliza um botão que direciona o usuário para o site oficial relacionado ao filme, permitindo o acesso a conteúdos externos.
 A interface também possui botões de navegação para retornar à página inicial ou avançar e retornar entre as informações disponíveis. Dessa forma, a tela funciona como uma área de consulta e navegação dentro do aplicativo..
@@ -33,9 +36,9 @@ A interface também possui botões de navegação para retornar à página inici
 ---
 
 ## Tela Apresentação
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/bb859aeb-cb7d-41ea-ab88-e05fe9f221cb" />
+<img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/acc0a457-142c-4bd7-a9ff-57a64fa4f0ba" />
 
-### Finalidade:
+## Finalidade:
 
 Tela de apresentação do jogo e seus conceitos, como exibição de modelos 3d de props e cenários, além de explicar a parte técnica do jogo como mecânicas, keybindigs e propriedades do jogo. 
 
