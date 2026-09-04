@@ -1,6 +1,8 @@
 # Descrição dos Elementos
 
 ## Tela Inicial
+<img width="1131" height="1600" alt="image" src="https://github.com/user-attachments/assets/8818a3df-fb60-477a-8090-382803c459d8" />
+
 
 ### Finalidade
 
