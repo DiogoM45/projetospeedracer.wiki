@@ -51,21 +51,3 @@ Tela de apresentação do jogo e seus conceitos, como exibição de modelos 3d d
 
 ---
 
-## Tela Desenvolvimento
-<img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/bb859aeb-cb7d-41ea-ab88-e05fe9f221cb" />
-
-### Finalidade:
-
-Uma tela que há de apresentar o processo de desenvolvimento do jogo do Speed Racer, desde a fase conceitual com concepts arts e turn arounds, até a parte prática como relatos da programação e dificuldades encaradas na confecção do projeto.
-
-| Elemento | Widget | Atributo/Método | Fonte de Dados | Estrutura |
-|---|---|---|---|---|
-| RoladorTela | SingleChildScrollView | scrollDirection, child | roll.json | id |
-| Texto | Text | style, textAlign, color | textos.json | id, texto, size |
-| Imagens | Image | image, width, height, fit | imagens.json | id, nome, caminho |
-| BotaoRetorno | IconButton | OnPressed, child, tolltip, icon | botoes.json | id, texto, size |
-
-
-</body></html><!--EndFragment-->
-</body>
-</html>
