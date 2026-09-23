@@ -9,31 +9,9 @@ Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestor
 | Elemento | Widget | Atributo/Método | Fonte de Dados | Estrutura |
 |---|---|---|---|---|
 | Título | Text | style, textAlign, color | textos.json | id, texto, size |
-| NomeMúsica | Marquee (importado) | text, style, velocity, scrollAxis, pauseAfterRound | musicas.json | id, nome, link |
 | BotãoSpeedRacer | ElevatedButton | OnPressed, child | botoes.json | id, texto, size |
 | BotãoProximaPagina | ElevatedButton | OnPressed, child | botoes.json | id, texto, size |
 
-
-## Tela sobre Speed Racer (Filme)
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/ed58a359-7b91-4575-96c5-ce0bb1e1d3c0" />
-
-
-## Finalidade:
-
-Esta tela tem como finalidade apresentar informações gerais sobre o filme Speed Racer ao usuário. Por meio dela, o usuário pode acessar conteúdos relacionados ao filme, como atores, data de lançamento e direção.
-Além das informações exibidas na própria aplicação, a tela disponibiliza um botão que direciona o usuário para o site oficial relacionado ao filme, permitindo o acesso a conteúdos externos.
-A interface também possui botões de navegação para retornar à página inicial ou avançar e retornar entre as informações disponíveis. Dessa forma, a tela funciona como uma área de consulta e navegação dentro do aplicativo..
-
-| Elemento | Widget | Atributo/Método | Fonte de Dados | Estrutura |
-|---|---|---|---|---|
-| Título | Text | style, textAlign, color | textos.json | id, texto, size |
-| Informações | Text | style, textAlign, color | textos.json | id, texto, size |
-| IconCarro | Icon | icon, size, color | icones.json | icon, cor, size |
-| BotãoSite | ElevatedButton | OnPressed, child | botoes.json | id, texto, size |
-| BotãoPaginaInicial | ElevatedButton | OnPressed, child | botoes.json | id, texto, size |
-
-
----
 
 ## Tela Apresentação
 <img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/acc0a457-142c-4bd7-a9ff-57a64fa4f0ba" />
