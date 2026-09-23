@@ -25,7 +25,6 @@ Tela de apresentação do jogo e seus conceitos, como exibição de modelos 3d d
 | Título | Text | style, textAlign, color | textos.json | id, texto, size |
 | Texto | Text | style, textAlign, color | textos.json | id, texto, size |
 | Imagens | Image | image, width, height, fit | imagens.json | id, nome, caminho |
-| BotaoRetorno | IconButton | OnPressed, child, tolltip, icon | botoes.json | id, texto, size |
 
 ---
 
