@@ -14,7 +14,8 @@ Apresentar a dupla criadora da aplicação mobile e do jogo, a professora gestor
 
 
 ## Tela Apresentação
-<img width="631" height="600" alt="image" src="https://github.com/user-attachments/assets/acc0a457-142c-4bd7-a9ff-57a64fa4f0ba" />
+<img width="1190" height="661" alt="Captura de tela 2026-09-22 232532" src="https://github.com/user-attachments/assets/d98f1d07-b66b-4cd4-8fa0-b2fe9e495bc4" />
+
 
 ## Finalidade:
 
